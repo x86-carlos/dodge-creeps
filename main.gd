@@ -3,9 +3,9 @@ extends Node
 @export var mob_scene: PackedScene
 var score
 
-func _ready():
-	LoadRemoteFile()
-	pass
+func _process(delta):
+	if Input.is_action_pressed("load"):
+		LoadRemoteFile()
 
 func LoadRemoteFile():
 		var http_request = HTTPRequest.new()
